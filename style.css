@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: #ffff0097;
+    width: 100%;
+    height: 100vh;
+}
+.crc{
+   
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: white;
+    margin: 200px;
+    padding: 30px;
+}
+h1{
+    padding: 10px;
+    text-transform: uppercase;
+}
+button{
+    font-size: 20px;
+    background: green;
+    border-radius:5px ;
+    color: #fff;
+}
